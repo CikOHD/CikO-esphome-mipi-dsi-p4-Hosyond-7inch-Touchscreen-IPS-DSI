@@ -90,4 +90,22 @@ display:
       it.rectangle(52, 52, 696, 376, Color::WHITE);
       it.filled_rectangle(300, 190, 200, 100, Color(0, 255, 0));
 
+external_components:
+  - source:
+      type: local
+      path: my_components
+    components: [ft5x06, mipi_dsi]
+
+touchscreen:
+  - platform: ft5x06
+    id: main_touch
+    i2c_id: bus_touch
+    address: 0x38
+    transform:
+      mirror_x: true
+      mirror_y: true
+    on_touch:
+      - lambda: |-
+          ESP_LOGI("TOUCH", "Dotik: x=%d, y=%d", touch.x, touch.y);
+    
 ```
