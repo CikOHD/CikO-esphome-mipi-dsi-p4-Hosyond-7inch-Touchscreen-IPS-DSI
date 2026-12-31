@@ -4,7 +4,7 @@ Home Assistant - ESPHome Builder
 Both the touch functionality and the screen itself work—something I couldn't get to work with the original drivers. 
 I used `- display: - platform: mipi_dsi` as a base.
 
-Place `ft5x06` and `mipi_dsi` into the folder where your `.YAML` file is saved. ... my_components/
+Place `ft5x06` and `mipi_dsi` into the folder where your `.YAML` file is saved. ... `my_components/` or via a direct link to GIT...
 ```
 external_components:
   - source:
