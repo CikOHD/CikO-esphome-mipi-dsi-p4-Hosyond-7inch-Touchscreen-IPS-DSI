@@ -1,2 +1,5 @@
-# CikO-esphome-mipi-dsi-p4-Hosyond-7inch-Touchscreen-IPS-DSI
-Home Assistant - ESPHome Builder - Hosyond 7 Inch Touchscreen IPS DSI Display Capacitive Screen 800 × 480 MIPI DSI Connection Driver-free Compatible with Raspberry Pi 5/4/3
+# Hosyond 7 Inch Touchscreen IPS DSI Display Capacitive Screen 800 × 480 MIPI DSI Connection Driver-free Compatible with Raspberry Pi 5/4/3 Purchased on Amazon ... [Link](https://www.amazon.de/-/en/Hosyond-Touchscreen-Capacitive-Connection-Driver-free/dp/B0FDQ82P3Y/ref=sr_1_3?crid=1Y3V5OCJIT4Y5&dib=eyJ2IjoiMSJ9.hfMVLKOBbbhXc2-H6Of4214aUbAjeBWx7TLPChWejKFArLjXVzTCcp96ltbPTCeAhoKiwdZb9Q_jeX04iGiWWSoUJ4sSlpWmewiTevEEbh3VbDPYDjF6Mi4jf7L_33Kogssgx2pRktbqIu_m3zCOXfgyRYu-JrfPwtC1RQg1ZeP0rLq6OOknuBki2SAEaP_eVMexNpukzTUMikDbsu_sb3mNx_qePzYvv4H6NRkmUpo.tX37j_-zefkXUMWDp47XZoeQW9Xs01WjQTri_cBeJQ0&dib_tag=se&keywords=Hosyond%2B7%2BInch%2BTouchscreen%2BIPS%2BDSI%2BDisplay%2BCapacitive%2BScreen%2B800%2B%C3%97%2B480%2BMIPI%2BDSI%2BConnection%2BDriver-free%2BCompatible%2Bwith%2BRaspberry%2BPi%2B5%2F4%2F3&qid=1798747075&sprefix=hosyond%2B7%2Binch%2Btouchscreen%2Bips%2Bdsi%2Bdisplay%2Bcapacitive%2Bscreen%2B800%2B480%2Bmipi%2Bdsi%2Bconnection%2Bdriver-free%2Bcompatible%2Bwith%2Braspberry%2Bpi%2B5%2F4%2F3%2Caps%2C112&sr=8-3&th=1)
+
+Home Assistant - ESPHome Builder
+Both the touch functionality and the screen itself work—something I couldn't get to work with the original drivers. 
+Uporabil sem - display: - platform: mipi_dsi
