@@ -4,6 +4,9 @@ Home Assistant - ESPHome Builder
 Both the touch functionality and the screen itself work—something I couldn't get to work with the original drivers. 
 I used `- display: - platform: mipi_dsi` as a base.
 
+Place `ft5x06` and `mipi_dsi` into the folder where your `.YAML` file is saved. ... my_components/
+
+
 If we start from the beginning... First, editing the YAML... Thats for  -  JC-ESP32P4-M3-DEV
 ```
 Adding to the .YAML .... 
