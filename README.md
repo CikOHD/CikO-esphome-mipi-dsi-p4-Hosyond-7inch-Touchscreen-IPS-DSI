@@ -48,7 +48,7 @@ esphome:
           delay(100);
           id(display_i2c).write_byte(0x86, 0xFF);  // REG_PWM: polna svetlost
           delay(100);
-      - script.execute: backlight_wake 
+#      - script.execute: backlight_wake 
 
 psram:
   mode: hex
