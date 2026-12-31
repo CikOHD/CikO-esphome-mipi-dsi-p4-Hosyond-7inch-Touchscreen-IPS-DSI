@@ -2,4 +2,4 @@
 
 Home Assistant - ESPHome Builder
 Both the touch functionality and the screen itself work—something I couldn't get to work with the original drivers. 
-Uporabil sem - display: - platform: mipi_dsi
+I used `- display: - platform: mipi_dsi` as a base.
