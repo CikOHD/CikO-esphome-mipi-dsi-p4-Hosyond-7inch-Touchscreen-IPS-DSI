@@ -5,7 +5,7 @@ Both the touch functionality and the screen itself work—something I couldn't g
 I used `- display: - platform: mipi_dsi` as a base.
 
 If we start from the beginning... First, editing the YAML... Thats for  -  JC-ESP32P4-M3-DEV
-
+```
 Adding to the .YAML .... 
 esphome: 
 .
@@ -90,4 +90,4 @@ display:
       it.rectangle(52, 52, 696, 376, Color::WHITE);
       it.filled_rectangle(300, 190, 200, 100, Color(0, 255, 0));
 
-
+```
